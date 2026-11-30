@@ -83,6 +83,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
 | [0149-max-points-on-a-line](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0149-max-points-on-a-line) |
+| [0202-happy-number](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0567-permutation-in-string](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0567-permutation-in-string/) | Medium |
@@ -165,6 +166,7 @@
 | [0096-unique-binary-search-trees](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0172-factorial-trailing-zeroes) |
+| [0202-happy-number](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0202-happy-number/) | Easy |
 | [0223-rectangle-area](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0223-rectangle-area) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -242,6 +244,7 @@
 | [0141-linked-list-cycle](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0202-happy-number/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0481-magical-string](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0481-magical-string) |
 | [0567-permutation-in-string](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0567-permutation-in-string/) | Medium |
@@ -541,4 +544,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
