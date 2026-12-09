@@ -15,15 +15,22 @@ public:
     bool containsNearbyDuplicate(vector<int>& nums, int k) {
         ios_base::sync_with_stdio(false);
         cin.tie(NULL);
-        int n = nums.size();
-        unordered_map<int, int> mp;
-        for(int i=0; i<n; i++) {
-            if(mp.find(nums[i]) != mp.end() &&
-             abs(mp[nums[i]]-i)<=k) {
-                return true;
-            }else {
-                mp[nums[i]] = i;
+        // Sliding Window Baby
+        // 1) abs(i-j) <= k
+        // 2) check set
+        int n=nums.size();
+        unordered_set<int> st;
+        int i=0, j=0;
+        while(j<n){
+            if(abs(i-j) > k) {
+                st.erase(nums[i]);
+                i++;
             }
+            if(st.find(nums[j]) != st.end()) {
+                return true;
+            }
+            st.insert(nums[j]);
+            j++;
         }
         return false;
     }
