@@ -193,6 +193,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0202-happy-number/) | Easy |
 | [0223-rectangle-area](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0223-rectangle-area) |
+| [0319-bulb-switcher](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -620,4 +621,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
