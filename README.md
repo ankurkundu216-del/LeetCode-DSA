@@ -197,6 +197,7 @@
 | [0371-sum-of-two-integers](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0812-largest-triangle-area](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/1140-stone-game-ii) |
@@ -502,6 +503,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -511,6 +513,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -536,6 +539,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0371-sum-of-two-integers](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
