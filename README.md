@@ -88,6 +88,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -432,6 +433,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ankurkundu216-del/LeetCode-DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
